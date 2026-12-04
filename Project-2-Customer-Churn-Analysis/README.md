@@ -1,6 +1,6 @@
 # Customer Churn Analysis
 
-## Project Objective
+## Objective
 
 ### Identify factors influencing customer churn and build insights that can improve customer retention.
 
