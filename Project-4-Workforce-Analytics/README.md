@@ -1,6 +1,6 @@
 # Workforce Analytics
 
-## Project Objective
+## Objective
 
 ### Analyze employee and productivity data to identify operational improvements and workforce trends.
 
