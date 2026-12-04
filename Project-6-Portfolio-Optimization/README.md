@@ -1,6 +1,6 @@
 # Portfolio Optimization
 
-## Project Objective
+## Objective
 
 ### Develop investment portfolios using quantitative methods to maximize returns while managing risks.
 
