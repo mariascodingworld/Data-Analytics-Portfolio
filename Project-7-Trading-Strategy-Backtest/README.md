@@ -1,6 +1,6 @@
 # Trading Strategy Backtest
 
-## Project Objective
+## Objective
 
 ### Design and evaluate trading strategies using historical market data and performance metrics.
 
