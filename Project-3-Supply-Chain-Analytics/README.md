@@ -1,6 +1,6 @@
 # Supply Chain Analytics
 
-## Project Objective
+## Objective
 
 ### Analyze inventory, supplier performance, and logistics metrics to improve operational efficiency.
 
