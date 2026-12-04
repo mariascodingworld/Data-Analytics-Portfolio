@@ -1,6 +1,6 @@
 # S&P Financial Analysis
 
-## Project Objective
+## Objective
 
 ### Analyze stock market performance, volatility, and risk metrics across major companies and sectors.
 
